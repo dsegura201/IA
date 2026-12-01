@@ -22,6 +22,3 @@ Prácticas de la asignatura de **Inteligencia Artificial** del Doble Grado en In
 ## Créditos
 
 Los simuladores, mapas, scripts y el resto de material base pertenecen al profesorado de la asignatura (repositorios oficiales: [practica2](https://github.com/ugr-ccia-IA/practica2) y [practica3](https://github.com/ugr-ccia-IA/practica3)). Para compilar y ejecutar, sigue el `README_Profesorado.md` de cada carpeta.
-## Autor
-
-**David Segura Sánchez** · [@dsegura201](https://github.com/dsegura201)
