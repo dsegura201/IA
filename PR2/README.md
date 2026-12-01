@@ -1,9 +1,5 @@
 # Inteligencia Artificial – Práctica 2: agentes con búsqueda
 
-Solución de **David Segura Sánchez** para la Práctica 2 de *Inteligencia Artificial* (Doble Grado en Informática y Matemáticas, Universidad de Granada), sobre el simulador que proporciona el profesorado.
-
-## Qué hay aquí
-
 Dos agentes que se mueven por un mapa con terreno, desniveles y objetos. Cada nivel del simulador pide un comportamiento distinto.
 
 | Agente | Niveles | Qué hace |
@@ -29,7 +25,3 @@ El resto del proyecto (simulador, mapas, `CMakeLists.txt`, scripts de instalaci�
 ## Cómo compilar y ejecutar
 
 Sigue la guía de instalación del simulador: [README_Profesorado.md](./README_Profesorado.md).
-
-## Autor
-
-David Segura Sánchez · Doble Grado en Informática y Matemáticas · UGR
