@@ -1,6 +1,6 @@
 # Inteligencia Artificial · UGR
 
-Prácticas de la asignatura de **Inteligencia Artificial** del Doble Grado en Informática y Matemáticas (Universidad de Granada). Cada práctica se resuelve sobre un simulador que proporciona el profesorado; en cada carpeta está mi solución.
+Prácticas de la asignatura de **Inteligencia Artificial** del Doble Grado en Informática y Matemáticas (Universidad de Granada). Cada práctica se resuelve sobre un simulador que proporciona el profesorado.
 
 | Carpeta | Práctica | Técnicas |
 |---|---|---|
