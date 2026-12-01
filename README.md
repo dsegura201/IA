@@ -90,11 +90,3 @@ Cada carpeta incluye el `README_Profesorado.md` del simulador con las instruccio
 </details>
 
 ---
-
-## 🤝 Créditos
-
-Los simuladores, mapas, scripts y el resto del material base pertenecen al profesorado de la asignatura. Repositorios oficiales: [`practica2`](https://github.com/ugr-ccia-IA/practica2) y [`practica3`](https://github.com/ugr-ccia-IA/practica3).
-
-<p align="center">
-  <b>David Segura Sánchez</b> · <a href="https://github.com/dsegura201">@dsegura201</a>
-</p>
