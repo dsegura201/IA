@@ -65,8 +65,6 @@ Con una **heurística propia** que valora fichas en meta o en casillas seguras, 
 </tr>
 </table>
 
-> 🏆 Según la memoria, la heurística propia gana entre el **85 % y el 90 %** de las partidas contra la mayoría de rivales.
-
 ---
 
 ## 🚀 Cómo compilar y ejecutar
