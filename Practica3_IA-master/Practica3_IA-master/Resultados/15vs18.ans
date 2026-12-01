@@ -1,0 +1,1272 @@
+[1;35m++++++++++++++++++++++++++++++++++++++[0m
+[1;35m¡COMIENZA LA PARTIDA![0m
+[1;35mJugador 1: id15[0m
+[1;35mJugador 2: id18[0m
+[1;35m++++++++++++++++++++++++++++++++++++++[0m
+[1;36m----------------[0m
+[1;36mTurno: 1[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 24
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: 1.62162 Accion: Amarillo 1 69
+[1;38;5;208mMovimiento elegido: Amarillo 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 586584[0m
+[1;37mNodos evaluados: 375609[0m
+[1;32mTotal de nodos: 962193[0m
+[1;32mTiempo de generación+evaluación: 5.35573[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 5.75084 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 2[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 7
+Valor MiniMax: -1.62162 Accion: Azul 0 5
+[1;38;5;208mMovimiento elegido: Azul 0 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2344164[0m
+[1;37mNodos evaluados: 1155844[0m
+[1;33mTotal de nodos: 3500008[0m
+[1;32mTiempo de generación+evaluación: 19.3726[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.936 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 3[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 1.75676 Accion: Rojo 0 6
+[1;38;5;208mMovimiento elegido: Rojo 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2331139[0m
+[1;37mNodos evaluados: 1168871[0m
+[1;33mTotal de nodos: 3500010[0m
+[1;32mTiempo de generación+evaluación: 18.6654[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.2042 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 4[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 2 Accion: Azul 1 69
+[1;38;5;208mMovimiento elegido: Azul 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2175468[0m
+[1;37mNodos evaluados: 1324543[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 19.3161[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.703 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 5[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 20
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -0.756758 Accion: Verde 1 4
+[1;38;5;208mMovimiento elegido: Verde 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 841278[0m
+[1;37mNodos evaluados: 463669[0m
+[1;32mTotal de nodos: 1304947[0m
+[1;32mTiempo de generación+evaluación: 6.67992[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 7.18776 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 6[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 16
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -1.90735e-06 Accion: Amarillo 0 6
+[1;38;5;208mMovimiento elegido: Amarillo 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 114850[0m
+[1;37mNodos evaluados: 41335[0m
+[1;32mTotal de nodos: 156185[0m
+[1;32mTiempo de generación+evaluación: 0.695186[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.77158 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 7[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 12
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: -12.0405 Accion: Amarillo 0 1
+[1;38;5;208mMovimiento elegido: Amarillo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 458439[0m
+[1;37mNodos evaluados: 308954[0m
+[1;32mTotal de nodos: 767393[0m
+[1;32mTiempo de generación+evaluación: 3.87408[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 4.18474 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 8[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 10.7703 Accion: Rojo 0 2
+[1;38;5;208mMovimiento elegido: Rojo 0 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2102458[0m
+[1;37mNodos evaluados: 1397551[0m
+[1;33mTotal de nodos: 3500009[0m
+[1;32mTiempo de generación+evaluación: 19.5083[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.8684 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 9[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 10.7703 Accion: Rojo 1 1
+[1;38;5;208mMovimiento elegido: Rojo 1 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1988682[0m
+[1;37mNodos evaluados: 1511329[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 20.4202[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.7172 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 10[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 8
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Valor MiniMax: -5.79729 Accion: Amarillo 0 5
+[1;38;5;208mMovimiento elegido: Amarillo 0 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2366358[0m
+[1;37mNodos evaluados: 1133652[0m
+[1;33mTotal de nodos: 3500010[0m
+[1;32mTiempo de generación+evaluación: 19.0931[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.7298 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 11[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 3
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -6.81081 Accion: Verde 0 2
+[1;38;5;208mMovimiento elegido: Verde 0 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1999151[0m
+[1;37mNodos evaluados: 1081274[0m
+[1;32mTotal de nodos: 3080425[0m
+[1;32mTiempo de generación+evaluación: 16.7684[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 18.1125 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 12[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 6.81081 Accion: Rojo 1 4
+[1;38;5;208mMovimiento elegido: Rojo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2266427[0m
+[1;37mNodos evaluados: 1233582[0m
+[1;33mTotal de nodos: 3500009[0m
+[1;32mTiempo de generación+evaluación: 20.0561[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.6279 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 13[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 7
+Valor MiniMax: 6.56757 Accion: Rojo 1 69
+[1;38;5;208mMovimiento elegido: Rojo 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2288108[0m
+[1;37mNodos evaluados: 1211896[0m
+[1;33mTotal de nodos: 3500004[0m
+[1;32mTiempo de generación+evaluación: 19.7164[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.3721 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 14[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 18
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -1.13513 Accion: Verde 0 6
+[1;38;5;208mMovimiento elegido: Verde 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 784814[0m
+[1;37mNodos evaluados: 394191[0m
+[1;32mTotal de nodos: 1179005[0m
+[1;32mTiempo de generación+evaluación: 7.35758[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 7.9414 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 15[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 15
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: 1.62162 Accion: Verde 1 69
+[1;38;5;208mMovimiento elegido: Verde 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 388178[0m
+[1;37mNodos evaluados: 205753[0m
+[1;32mTotal de nodos: 593931[0m
+[1;32mTiempo de generación+evaluación: 3.51267[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 3.78683 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 16[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 12
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: -3.16216 Accion: Amarillo 1 2
+[1;38;5;208mMovimiento elegido: Amarillo 1 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 587134[0m
+[1;37mNodos evaluados: 305155[0m
+[1;32mTotal de nodos: 892289[0m
+[1;32mTiempo de generación+evaluación: 4.45862[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 4.82231 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 17[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: -2 Accion: Rojo 0 1
+[1;38;5;208mMovimiento elegido: Rojo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2194090[0m
+[1;37mNodos evaluados: 1305922[0m
+[1;33mTotal de nodos: 3500012[0m
+[1;32mTiempo de generación+evaluación: 18.8289[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.3721 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 18[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: -7.62162 Accion: Azul 0 6
+[1;38;5;208mMovimiento elegido: Azul 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2060061[0m
+[1;37mNodos evaluados: 1439946[0m
+[1;33mTotal de nodos: 3500007[0m
+[1;32mTiempo de generación+evaluación: 20.1871[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.7169 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 19[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: -7.62162 Accion: Azul 1 5
+[1;38;5;208mMovimiento elegido: Azul 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2088885[0m
+[1;37mNodos evaluados: 1411126[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 18.4988[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 19.9552 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 20[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 12
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: 1.62162 Accion: Amarillo 1 4
+[1;38;5;208mMovimiento elegido: Amarillo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 799133[0m
+[1;37mNodos evaluados: 454892[0m
+[1;32mTotal de nodos: 1254025[0m
+[1;32mTiempo de generación+evaluación: 6.44058[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 7.01092 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 21[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 8
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -2.97298 Accion: Amarillo 0 5
+[1;38;5;208mMovimiento elegido: Amarillo 0 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2249625[0m
+[1;37mNodos evaluados: 1204184[0m
+[1;32mTotal de nodos: 3453809[0m
+[1;32mTiempo de generación+evaluación: 20.1119[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.7982 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 22[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 8
+Valor MiniMax: -0.810814 Accion: Azul 1 2
+[1;38;5;208mMovimiento elegido: Azul 1 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2244777[0m
+[1;37mNodos evaluados: 1255231[0m
+[1;33mTotal de nodos: 3500008[0m
+[1;32mTiempo de generación+evaluación: 19.8949[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.52 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 23[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: -1.62162 Accion: Rojo 0 4
+[1;38;5;208mMovimiento elegido: Rojo 0 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2045109[0m
+[1;37mNodos evaluados: 1454902[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 20.4594[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.9417 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 24[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 4
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Valor MiniMax: -2 Accion: Amarillo 0 1
+[1;38;5;208mMovimiento elegido: Amarillo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2086324[0m
+[1;37mNodos evaluados: 1413682[0m
+[1;33mTotal de nodos: 3500006[0m
+[1;32mTiempo de generación+evaluación: 20.2287[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.705 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 25[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 19
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: 6.60811 Accion: Amarillo 1 4
+[1;38;5;208mMovimiento elegido: Amarillo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 810391[0m
+[1;37mNodos evaluados: 511388[0m
+[1;32mTotal de nodos: 1321779[0m
+[1;32mTiempo de generación+evaluación: 7.90415[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 8.4683 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 26[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 7
+Valor MiniMax: -6.60811 Accion: Rojo 0 1
+[1;38;5;208mMovimiento elegido: Rojo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2239634[0m
+[1;37mNodos evaluados: 1260373[0m
+[1;33mTotal de nodos: 3500007[0m
+[1;32mTiempo de generación+evaluación: 20.6279[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 22.2566 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 27[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 0.405411 Accion: Rojo 0 2
+[1;38;5;208mMovimiento elegido: Rojo 0 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2286608[0m
+[1;37mNodos evaluados: 1213403[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 20.6828[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 22.2866 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 28[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 16
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -3.54054 Accion: Amarillo 0 1
+[1;38;5;208mMovimiento elegido: Amarillo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 353113[0m
+[1;37mNodos evaluados: 197342[0m
+[1;32mTotal de nodos: 550455[0m
+[1;32mTiempo de generación+evaluación: 3.3037[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 3.54214 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 29[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 11
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: 2 Accion: Amarillo 1 5
+[1;38;5;208mMovimiento elegido: Amarillo 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 112459[0m
+[1;37mNodos evaluados: 47422[0m
+[1;32mTotal de nodos: 159881[0m
+[1;32mTiempo de generación+evaluación: 0.893339[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.969987 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 30[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 59.5 Accion: Rojo 1 5
+[1;38;5;208mMovimiento elegido: Rojo 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2222878[0m
+[1;37mNodos evaluados: 1277130[0m
+[1;33mTotal de nodos: 3500008[0m
+[1;32mTiempo de generación+evaluación: 20.1549[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.6966 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 31[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 27.6486 Accion: Rojo 1 69
+[1;38;5;208mMovimiento elegido: Rojo 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1984363[0m
+[1;37mNodos evaluados: 1515652[0m
+[1;33mTotal de nodos: 3500015[0m
+[1;32mTiempo de generación+evaluación: 20.2608[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.6108 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 32[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 6
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -25.7027 Accion: Verde 0 6
+[1;38;5;208mMovimiento elegido: Verde 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 286993[0m
+[1;37mNodos evaluados: 177682[0m
+[1;32mTotal de nodos: 464675[0m
+[1;32mTiempo de generación+evaluación: 2.68603[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 2.88351 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 33[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 4
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -19.2973 Accion: Verde 1 2
+[1;38;5;208mMovimiento elegido: Verde 1 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 204807[0m
+[1;37mNodos evaluados: 82996[0m
+[1;32mTotal de nodos: 287803[0m
+[1;32mTiempo de generación+evaluación: 1.65723[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 1.80437 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 34[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 2
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -21.7297 Accion: Verde 1 69
+[1;38;5;208mMovimiento elegido: Verde 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 364937[0m
+[1;37mNodos evaluados: 209024[0m
+[1;32mTotal de nodos: 573961[0m
+[1;32mTiempo de generación+evaluación: 3.07623[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 3.32887 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 35[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 21.7297 Accion: Rojo 1 4
+[1;38;5;208mMovimiento elegido: Rojo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2191271[0m
+[1;37mNodos evaluados: 1308739[0m
+[1;33mTotal de nodos: 3500010[0m
+[1;32mTiempo de generación+evaluación: 19.1281[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.6234 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 36[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 27.027 Accion: Azul 0 6
+[1;38;5;208mMovimiento elegido: Azul 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2146285[0m
+[1;37mNodos evaluados: 1353722[0m
+[1;33mTotal de nodos: 3500007[0m
+[1;32mTiempo de generación+evaluación: 18.6431[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.1116 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 37[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 27.027 Accion: Azul 1 6
+[1;38;5;208mMovimiento elegido: Azul 1 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2298175[0m
+[1;37mNodos evaluados: 1201835[0m
+[1;33mTotal de nodos: 3500010[0m
+[1;32mTiempo de generación+evaluación: 19.2688[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.8162 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 38[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 7
+Valor MiniMax: 27.027 Accion: Rojo 1 69
+[1;38;5;208mMovimiento elegido: Rojo 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2090231[0m
+[1;37mNodos evaluados: 1409778[0m
+[1;33mTotal de nodos: 3500009[0m
+[1;32mTiempo de generación+evaluación: 20.1151[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.5823 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 39[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 27.0541 Accion: Rojo 0 20
+[1;38;5;208mMovimiento elegido: Rojo 0 20[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2144643[0m
+[1;37mNodos evaluados: 1355368[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 16.9668[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 18.3316 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 40[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 18
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -25.2568 Accion: Verde 1 5
+[1;38;5;208mMovimiento elegido: Verde 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1096416[0m
+[1;37mNodos evaluados: 686521[0m
+[1;32mTotal de nodos: 1782937[0m
+[1;32mTiempo de generación+evaluación: 8.48104[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 9.18946 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 41[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 16
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -27.5405 Accion: Verde 1 1
+[1;38;5;208mMovimiento elegido: Verde 1 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 468282[0m
+[1;37mNodos evaluados: 233209[0m
+[1;32mTotal de nodos: 701491[0m
+[1;32mTiempo de generación+evaluación: 3.34763[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 3.66013 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 42[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 27.4865 Accion: Rojo 1 4
+[1;38;5;208mMovimiento elegido: Rojo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2248820[0m
+[1;37mNodos evaluados: 1251192[0m
+[1;33mTotal de nodos: 3500012[0m
+[1;32mTiempo de generación+evaluación: 19.3411[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 20.7141 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 43[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 27.4865 Accion: Rojo 1 2
+[1;38;5;208mMovimiento elegido: Rojo 1 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1964590[0m
+[1;37mNodos evaluados: 1535421[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 20.1459[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 21.2662 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 44[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 12
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: -22.527 Accion: Verde 0 2
+[1;38;5;208mMovimiento elegido: Verde 0 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 738544[0m
+[1;37mNodos evaluados: 523253[0m
+[1;32mTotal de nodos: 1261797[0m
+[1;32mTiempo de generación+evaluación: 6.5665[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 7.07084 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 45[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 9
+Número de fichas en meta: 0
+Profundidad máxima calculada: 8
+Valor MiniMax: -17.5135 Accion: Verde 0 4
+[1;38;5;208mMovimiento elegido: Verde 0 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 288498[0m
+[1;37mNodos evaluados: 147913[0m
+[1;32mTotal de nodos: 436411[0m
+[1;32mTiempo de generación+evaluación: 2.0604[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 2.2599 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 46[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 28.1351 Accion: Rojo 1 5
+[1;38;5;208mMovimiento elegido: Rojo 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2321133[0m
+[1;37mNodos evaluados: 1178878[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 16.3752[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 17.9553 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 47[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 27.3243 Accion: Rojo 1 1
+[1;38;5;208mMovimiento elegido: Rojo 1 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2218187[0m
+[1;37mNodos evaluados: 1281824[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 17.461[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 18.9773 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 48[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 6
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -27.6486 Accion: Verde 1 69
+[1;38;5;208mMovimiento elegido: Verde 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1372223[0m
+[1;37mNodos evaluados: 916666[0m
+[1;32mTotal de nodos: 2288889[0m
+[1;32mTiempo de generación+evaluación: 11.4321[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 12.3424 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 49[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 2
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -28.1081 Accion: Amarillo 0 6
+[1;38;5;208mMovimiento elegido: Amarillo 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 396277[0m
+[1;37mNodos evaluados: 214090[0m
+[1;32mTotal de nodos: 610367[0m
+[1;32mTiempo de generación+evaluación: 2.77991[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 3.05511 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 50[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 1
+Número de fichas en meta: 0
+Profundidad máxima calculada: 9
+Valor MiniMax: -22.7027 Accion: Verde 0 20
+[1;38;5;208mMovimiento elegido: Verde 0 20[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1256483[0m
+[1;37mNodos evaluados: 845848[0m
+[1;32mTotal de nodos: 2102331[0m
+[1;32mTiempo de generación+evaluación: 8.64081[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 9.47691 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 51[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 13
+Número de fichas en meta: 0
+Profundidad máxima calculada: 7
+Valor MiniMax: -28.1081 Accion: Verde 1 5
+[1;38;5;208mMovimiento elegido: Verde 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 205108[0m
+[1;37mNodos evaluados: 105129[0m
+[1;32mTotal de nodos: 310237[0m
+[1;32mTiempo de generación+evaluación: 1.42796[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 1.56927 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 52[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 31.1081 Accion: Rojo 1 4
+[1;38;5;208mMovimiento elegido: Rojo 1 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2279137[0m
+[1;37mNodos evaluados: 1220873[0m
+[1;33mTotal de nodos: 3500010[0m
+[1;32mTiempo de generación+evaluación: 16.3481[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 17.8355 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 53[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 20.8649 Accion: Azul 0 10
+[1;38;5;208mMovimiento elegido: Azul 0 10[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2338201[0m
+[1;37mNodos evaluados: 1161810[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 14.9116[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 16.4645 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 54[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Límite de nodos alcanzado, devolviendo el mejor nodo parcial
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 21.6757 Accion: Azul 0 6
+[1;38;5;208mMovimiento elegido: Azul 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2317137[0m
+[1;37mNodos evaluados: 1182867[0m
+[1;33mTotal de nodos: 3500004[0m
+[1;32mTiempo de generación+evaluación: 14.5064[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 16.0483 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 55[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 21.4595 Accion: Azul 1 10
+[1;38;5;208mMovimiento elegido: Azul 1 10[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2220412[0m
+[1;37mNodos evaluados: 1279600[0m
+[1;33mTotal de nodos: 3500012[0m
+[1;32mTiempo de generación+evaluación: 14.0327[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 15.4012 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 56[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Límite de nodos alcanzado. Evaluamos la heurística en el nodo actual.
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 21.4595 Accion: Azul 1 5
+[1;38;5;208mMovimiento elegido: Azul 1 5[0m
+[1;37m====================[0m
+[1;37mNodos generados: 2217766[0m
+[1;37mNodos evaluados: 1282245[0m
+[1;33mTotal de nodos: 3500011[0m
+[1;32mTiempo de generación+evaluación: 13.3356[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 14.7014 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 57[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 20
+Número de fichas en meta: 2
+Profundidad máxima calculada: 7
+Valor MiniMax: -19.4054 Accion: Verde 0 4
+[1;38;5;208mMovimiento elegido: Verde 0 4[0m
+[1;37m====================[0m
+[1;37mNodos generados: 299074[0m
+[1;37mNodos evaluados: 177395[0m
+[1;32mTotal de nodos: 476469[0m
+[1;32mTiempo de generación+evaluación: 1.79448[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 1.97509 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 58[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 16
+Número de fichas en meta: 2
+Profundidad máxima calculada: 7
+Valor MiniMax: -16.8108 Accion: Verde 0 2
+[1;38;5;208mMovimiento elegido: Verde 0 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 41788[0m
+[1;37mNodos evaluados: 18597[0m
+[1;32mTotal de nodos: 60385[0m
+[1;32mTiempo de generación+evaluación: 0.216617[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.241728 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 59[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 3
+Número de fichas en meta: 3
+Profundidad máxima calculada: 9
+Valor MiniMax: -20.5811 Accion: Amarillo 0 10
+[1;38;5;208mMovimiento elegido: Amarillo 0 10[0m
+[1;37m====================[0m
+[1;37mNodos generados: 27738[0m
+[1;37mNodos evaluados: 14163[0m
+[1;32mTotal de nodos: 41901[0m
+[1;32mTiempo de generación+evaluación: 0.147018[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.165921 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 60[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 10
+Valor MiniMax: 1e+09 Accion: Azul 1 2
+[1;38;5;208mMovimiento elegido: Azul 1 2[0m
+[1;37m====================[0m
+[1;37mNodos generados: 1592214[0m
+[1;37mNodos evaluados: 1233665[0m
+[1;32mTotal de nodos: 2825879[0m
+[1;32mTiempo de generación+evaluación: 10.3639[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 11.4089 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 61[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 9
+Valor MiniMax: 1e+09 Accion: Rojo 0 10
+[1;38;5;208mMovimiento elegido: Rojo 0 10[0m
+[1;37m====================[0m
+[1;37mNodos generados: 43421[0m
+[1;37mNodos evaluados: 34604[0m
+[1;32mTotal de nodos: 78025[0m
+[1;32mTiempo de generación+evaluación: 0.327925[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.355874 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 62[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 8
+Valor MiniMax: 1e+09 Accion: Rojo 0 1
+[1;38;5;208mMovimiento elegido: Rojo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 83851[0m
+[1;37mNodos evaluados: 67950[0m
+[1;32mTotal de nodos: 151801[0m
+[1;32mTiempo de generación+evaluación: 0.646589[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.70071 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 63[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 9
+Número de fichas en meta: 4
+Profundidad máxima calculada: 13
+Valor MiniMax: -1e+09 Accion: Amarillo 0 1
+[1;38;5;208mMovimiento elegido: Amarillo 0 1[0m
+[1;37m====================[0m
+[1;37mNodos generados: 678183[0m
+[1;37mNodos evaluados: 224560[0m
+[1;32mTotal de nodos: 902743[0m
+[1;32mTiempo de generación+evaluación: 3.59295[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 4.17346 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 64[0m
+[1;32mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 2
+Número de fichas en meta: 5
+Profundidad máxima calculada: 15
+Valor MiniMax: -1e+09 Accion: Amarillo 1 10
+[1;38;5;208mMovimiento elegido: Amarillo 1 10[0m
+[1;37m====================[0m
+[1;37mNodos generados: 61267[0m
+[1;37mNodos evaluados: 17056[0m
+[1;32mTotal de nodos: 78323[0m
+[1;32mTiempo de generación+evaluación: 0.319212[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.36519 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 65[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 4
+Número de fichas en meta: 5
+Profundidad máxima calculada: 15
+Valor MiniMax: -1e+09 Accion: Verde 1 6
+[1;38;5;208mMovimiento elegido: Verde 1 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 39372[0m
+[1;37mNodos evaluados: 8501[0m
+[1;32mTotal de nodos: 47873[0m
+[1;32mTiempo de generación+evaluación: 0.189367[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.216348 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 66[0m
+[1;33mJugador actual: 1 (id15)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Número de hijos del nodo actual: 2
+Número de fichas en meta: 5
+Profundidad máxima calculada: 15
+Valor MiniMax: -1e+09 Accion: Verde 1 69
+[1;38;5;208mMovimiento elegido: Verde 1 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 35965[0m
+[1;37mNodos evaluados: 8014[0m
+[1;32mTotal de nodos: 43979[0m
+[1;32mTiempo de generación+evaluación: 0.171712[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.1955 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 67[0m
+[1;34mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 3
+Valor MiniMax: 1e+09 Accion: Rojo 0 69
+[1;38;5;208mMovimiento elegido: Rojo 0 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 43[0m
+[1;37mNodos evaluados: 28[0m
+[1;32mTotal de nodos: 71[0m
+[1;32mTiempo de generación+evaluación: 0.000260845[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.000316182 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 68[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 2
+Valor MiniMax: 1e+09 Accion: Rojo 0 6
+[1;38;5;208mMovimiento elegido: Rojo 0 6[0m
+[1;37m====================[0m
+[1;37mNodos generados: 78[0m
+[1;37mNodos evaluados: 93[0m
+[1;32mTotal de nodos: 171[0m
+[1;32mTiempo de generación+evaluación: 0.000580657[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 0.000654406 segundos[0m
+[1;36m----------------[0m
+[1;36mTurno: 69[0m
+[1;31mJugador actual: 2 (id18)[0m
+[1;36m----------------[0m
+[1;38;5;208mRealizo un movimiento automatico[0m
+Profundidad máxima alcanzada: 1
+Valor MiniMax: 1e+09 Accion: Rojo 0 69
+[1;38;5;208mMovimiento elegido: Rojo 0 69[0m
+[1;37m====================[0m
+[1;37mNodos generados: 6[0m
+[1;37mNodos evaluados: 33[0m
+[1;32mTotal de nodos: 39[0m
+[1;32mTiempo de generación+evaluación: 7.1906e-05[0m
+[1;37m====================[0m
+[1;37mTiempo de movimiento: 9.5609e-05 segundos[0m
+[1;35m++++++++++++++++++++++++[0m
+[1;35mLa partida ha terminado[0m
+[1;35mHa ganado el jugador 2 (Azul)[0m
+[1;35m¡¡¡ENHORABUENA, id18!!![0m
+[1;35m++++++++++++++++++++++++[0m
