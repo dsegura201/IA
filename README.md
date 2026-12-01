@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17">
-  <img src="https://img.shields.io/badge/Dijkstra-A*-7c3aed?style=for-the-badge" alt="Dijkstra y A*">
-  <img src="https://img.shields.io/badge/Minimax-Poda%20α--β-0ea5e9?style=for-the-badge" alt="Minimax y poda alfa-beta">
-  <img src="https://img.shields.io/badge/UGR-Inform%C3%A1tica%20y%20Mates-b91c1c?style=for-the-badge" alt="UGR">
-</p>
 
 <p align="center">
   Prácticas de la asignatura de <b>Inteligencia Artificial</b> del Doble Grado en Informática y Matemáticas (Universidad de Granada).<br>
