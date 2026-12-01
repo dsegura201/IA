@@ -1,17 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Inteligencia Artificial · UGR" width="100%">
-</p>
-
-<<<<<<< HEAD
-<p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17">
   <img src="https://img.shields.io/badge/Dijkstra-A*-7c3aed?style=for-the-badge" alt="Dijkstra y A*">
   <img src="https://img.shields.io/badge/Minimax-Poda%20α--β-0ea5e9?style=for-the-badge" alt="Minimax y poda alfa-beta">
   <img src="https://img.shields.io/badge/UGR-Inform%C3%A1tica%20y%20Mates-b91c1c?style=for-the-badge" alt="UGR">
 </p>
-=======
-Prácticas de la asignatura de **Inteligencia Artificial** del Doble Grado en Informática y Matemáticas (Universidad de Granada). Cada práctica se resuelve sobre un simulador que proporciona el profesorado.
->>>>>>> 0932eecc0a5d68950c78fab0ec95f7d632ecc160
 
 <p align="center">
   Prácticas de la asignatura de <b>Inteligencia Artificial</b> del Doble Grado en Informática y Matemáticas (Universidad de Granada).<br>
