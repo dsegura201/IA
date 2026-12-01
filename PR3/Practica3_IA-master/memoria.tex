@@ -1,0 +1,225 @@
+\documentclass{article}
+
+\usepackage{marvosym}
+\input{../LosDelDGIIM.github.io/subjects/_assets/preambulo.tex}
+
+
+\usepackage{wasysym}
+\usepackage{booktabs}
+
+
+\newcommand{\gana}{{\color{green}\newmoon}}
+\newcommand{\pierde}{{\color{red}\newmoon}}
+
+
+
+\author{Arturo Olivares Martos}
+\title{Memoria Práctica 3. ParCheckers}
+\date{\today}
+
+
+
+\begin{document}
+    \maketitle
+    \begin{abstract}
+        En el presente documento se describirá una ligera memoria de la Práctica 3 de la asignatura de Inteligencia Artificial, en la que se lleva a cabo una versión del Parchís englobada en la Búsqueda con Adversario, el \emph{ParCheckers}. Se explicarán los métodos que se han implementado con el objetido de ganar el mayor número de partidas posibles, así como las estrategias que se han seguido para conseguirlo. Además, se incluirán los resultados obtenidos en las partidas jugadas contra otros jugadores y una breve reflexión sobre el desarrollo de la práctica.
+    \end{abstract}
+    \tableofcontents
+    \newpage
+
+    \section{Métodos de Búsqueda}
+
+    En la presente sección, se describirán los métodos de búsqueda que se han implementado para este juego, desde los primeros y más básicos desarrollados en el tutorial, hasta los más avanzados que no están siquiera descritos en el guión.
+
+    \subsection{Métodos sin Búsqueda en Árbol de Juego}
+
+    En primer lugar, y con el mero objetivo de familiarizarse con el juego y con el software empleado a la vez que seguía el guión, se implementaron algunos algoritmos básicos que no hacían uso de la búsqueda en árbol de juego, y que evidentemente no eran capaces de ganar partidas contra jugadores más avanzados. Por su poco interés, no se describirán en detalle, pero sí se mencionarán brevemente:
+    \begin{enumerate}
+        \item \ul{Decisiones Aleatorias}: Implementado en la función \verb|thinkAleatorio|.
+        
+        En este caso, el jugador simplemente selecciona una de las jugadas posibles al azar, sin ningún tipo de criterio.
+
+        \item \ul{Ficha más adelantada}: Implementado en la función \verb|thinkFichaMasAdelantada|.
+        
+        En este caso, de entre las fichas del jugador (contándose ambos colores) se selecciona la que más adelantada esté. 
+
+        \item \ul{Mejor Opción}: Implementado en la función \verb|thinkMejorOpcion|.
+        
+        En este caso, de todas las jugadas posibles, se selecciona aquella que provoque que se coma una ficha, que se llegue a la meta o que lleve a la victoria del jugador. Si no hay ninguna jugada de este tipo, se emplea el algoritmo anterior, el de la ficha más adelantada.
+    \end{enumerate}
+
+    Todos estos métodos se implementaron con el objetivo de familiarizarse con el juego y con el software, y no se emplearon en las partidas finales.
+
+    \subsection{Algoritmo Minimax}
+
+    El primer algoritmo de búsqueda en árbol de juego que se implementó fue el \emph{Minimax}, que se encuentra implementado en la función \verb|Minimax|. Este algoritmo es el más básico de los algoritmos de búsqueda en árbol de juego, y tiene como gran problema que explora una gran cantidad de nodos innecesarios. Como consecuencia, si no se especifica un valor de profundidad máximo adecuado, el número de nodos (que crece exponencialmente) podría hacer que el algoritmo tardase demasiado en responder, o incluso que no fuese capaz de responder en un tiempo razonable. Es por esto que se implementó la siguiente versión.
+
+    \subsection{Minimax Limitado}
+
+    Esta versión surge como solución al problema mencionado en el apartado anterior, y se encuentra implementada en la función \verb|MinimaxLimitado|. En este caso, se emplea la clase estática \verb|NodeCounter| para contar el número de nodos que se han generado y evaluado en el árbol de juego, de forma que está limitado a $3.5\cdot 10^6$ nodos, lo que permite que el algoritmo pueda responder en un tiempo razonable. Esto supone dos problemas, que debemos afrontar a lo largo de la práctica:
+    \begin{itemize}
+        \item Cuando se alcanza el límite de nodos, ha de elegirse una jugada sin saber si es la mejor o no. En el caso de tratarse de un nodo \verb|MAX|, se selecciona la jugada con el valor máximo de los nodos evaluados; pero esto no podremos hacerlo en el nodo \verb|MIN| puesto que si seleccionamos esa jugada podríamos llegar a una situación en la que el jugador contrario pueda ganar. Por tanto, en este caso simplemente se evalúa la heurística en un nodo hijo cualquiera, y se devuelve dicho valor.
+
+        \item El segundo problema surge cuando se alcanza el límite de nodos en el primer hijo explorado, de forma que no lleguemos en ningún momento a evaluar ningún nodo terminal y, por tanto, no tengamos un valor de utilidad que devolver (llegando a devolver basura y provocando una excepción). Para evitar esto, si se ha llegado al límite de nodos sin haber modificado el valor del parámetro \verb|alpha|, se debe devolver el valor de la heurística en un nodo hijo cualquiera y seleccionar dicha jugada. Esto evidentemente no garantiza que se esté seleccionando la mejor jugada, pero al menos se evita el error de devolver un valor basura.
+    \end{itemize}
+    De aquí en adelante, todos los algoritmos de búsqueda en árbol de juego que se implementen estarán limitados.
+
+    \subsection{Poda Alfa-Beta}
+
+    Como era de esperar, tras el algoritmo \emph{Minimax Limitado} se implementó la \emph{Poda Alfa-Beta}, que se encuentra implementada en la función \verb|Poda_AlfaBeta|. Este algoritmo implementa las podas de ramas que se pueden descartar, reduciendo así de forma muy significativa el número de nodos que se exploran en el árbol de juego. Esto permite que, para un mismo límite de nodos, se pueda explorar una mayor profundidad en el árbol de juego, lo que a su vez permite que se puedan evaluar mejor las jugadas y, por tanto, se seleccionen mejores jugadas.
+
+    \subsection{Poda con Ordenación}
+
+    Una mejora implementada en la función \verb|Poda_Ordenacion| es la ordenación de los nodos hijos antes de ser evaluados. Tan solo en el nivel $0$ de profundidad, antes de empezar a explorar los nodos hijos, se generan y evalúan todos los nodos hijos, y se ordenan de forma que el nodo con el mayor valor de heurística se encuentre al principio de la lista. De esta forma, con una heurística representativa, se intenta que la primera rama sea una buena jugada para el jugador, y que así se puedan realizar más podas en el árbol de juego.
+    \begin{itemize}
+        \item Este método tenía el problema que, para ordenar, antes hemos de generar todos los nodos hijos, lo que supone que se generen y evalúen nodos que luego no se van a explorar, siendo por tanto perjudicial. Es por ello que esta ordenación tan solo se realiza en el nivel $0$ de profundidad, nivel en el que se emplea \verb|ParchisSis|, mientras que en el resto de niveles se emplea la poda \emph{Alfa-Beta} normal, empleando para ello \verb|ParchisBro|.
+    \end{itemize}
+
+    \subsection{Poda con Profundidad Dinámica}
+
+    Hasta este punto, podemos asegurar que todas las mejoras que se han realizando mejoraban realmente los resultados (siempre que se emplee una heurística representativa), puesto que van enfocadas a explorar un mayor número de nodos. No obstante, en ningún momento se modifica la profundidad máxima que se puede alcanzar, y por tanto no se explora más allá de un cierto nivel. Con esta mejora, implementada en la función \verb|Poda_Dinamica|, se permite que, en el nivel $0$, se pueda elegir una profundidad máxima de forma dinámica (mediante la función \verb|calcularProfundidadMaxima|).
+    \begin{itemize}
+        \item En mi caso, esta mejora la realizo en función del número de movimientos que se pueden realizar, puesto que se estima que si hay más movimientos disponibles, la ramificación del árbol de juego será mayor, y por tanto se podrá explorar menos profundidad. Esto obstante no es determinista, puesto que puede ocurrir que el jugador en el nivel 0 tenga muy pocos movimientos, pero que su adversario tenga más adelante muchos, provocando que la ramificación del árbol de juego sea mayor. No obstante, sí se tiene más en cuenta el número de fichas que ya están en la meta, puesto que estas fichas no pueden ser movidas, y por tanto se tiene asegurada una menor ramificación en todo el árbol de juego.
+        \item Esta mejora, al igual que la anterior, se realiza únicamente en el nivel $0$ de profundidad, puesto que en caso contrario se podría llegar a que, en cada nivel, se fuese aumentando la profundidad máxima, lo que podría provocar que se explorase un número de nodos demasiado grande, y por tanto se tardase demasiado en responder.
+    \end{itemize}
+
+    Notemos que, en este momento, ya aparecen los primeros pesos que como programador nos hemos visto obligados a introducir en el código, sin saber cuáles son los valores óptimos. Posiblemente, dándole mayor peso a ciertos parámetros, se podrían obtener mejores resultados. Esta misma idea se desarrollará más adelante.
+
+    \subsection{Poda con Profundidad Dinámica junto con Ordenación}
+
+    Por (casi) último, se implementó una mejora que combina las dos anteriores, y que se encuentra implementada en la función \verb|Poda_Ordenacion_Dinamica|. En esta versión, y tan solo en el nivel $0$ de profundidad (como ya se explicó anteriormente), se ordenan los nodos hijos, y se calcula la profundidad máxima de forma dinámica. De esta forma, se busca maximizar el número de nodos explorados, obteniendo así (si la heurística empleada es representativa) mejores resultados.
+
+    \subsection{Búsqueda con Profundidad Iterativa}
+
+    Por último, y puesto que la profundidad dinámica no terminada de dar buenos resultados y había veces que se llegaba al límite sin poder devolver un valor representativo, y había veces que se devolvía un valor habiendo explorado menos de la mitad de los nodos disponibles, se decidió implementar un nuevo método de búsqueda. Este método, implementado en la función \verb|DescensoIterativo|, también se conoce por su nombre en inglés, \emph{Iterative Deepening Search}, y consiste en realizar una poda \emph{Alfa-Beta} normal (sin ordenación ni profundidad dinámica), pero en bucle y con profundidad máxima creciente, hasta llegar al límite de nodos o hasta llegar a una jugada que nos permita ganar la partida.\\
+
+    A priori, uno se podría plantear que este método no tiene utilidad, puesto que primer se realiza la búsqueda con profundidad máxima $i$ para luego repetir todo con profundidad máxima $i+1$, y así sucesivamente. No obstante, la gran utilidad de este método es que, antes de ejecutar la búsqueda con un nivel de profundidad mayor, se reordenan los nodos de forma que el primer nodo que se explore con profundidad $i+1$ sea el nodo que se eligió como mejor jugada en la búsqueda con profundidad $i$. Esto permite que, salvo cambios provocados por el nuevo nivel explorado, se pode de forma mucho (la diferencia es muy grande) más eficiente, y por tanto se exploren muchos más nodos.\\
+
+    Notemos que hay una gran cantidad de nodos que se generan y se evalúan repetidamente (esto se podría evitar, pero se propone como próxima mejora, puesto que no se ha implementado por problemas de tiempo), pero esto no supone problema porque, aun así, se realiza un gran número de podas y permite llegar a profundidades mucho mayores que las que se podrían alcanzar con el resto de métodos. Para hacernos una idea, esto permite alcanzar en la gran mayoría de movimientos profundidades de $11$, y en ciertos movimientos finales (cuando hay menos fichas y se está más cerca del fin de la partida, movimientos determinantes) se alcacen profundidades mayores de $30$, algo totalmente impensable en otros métodos de búsqueda.\\
+
+    Como gran contrapartida, este método es el que más tiempo tarda en responder, puesto que tan solo termina cuando se ha llegado a ganar la partida (tan solo afecta en los movimientos finales) o cuando se ha alcanzado el límite de nodos. Puesto que siempre cubre por tanto dicho límite, hace que se alcacen mejores resultados pero, como contrapartida, el coste computacional es mucho mayor que en el resto de métodos.
+
+    \subsection{Conclusión sobre el Método de Búsqueda}
+
+    Tras haber implementado todos estos métodos de búsqueda, se puede concluir que el mejor método de forma teórica (evidentemente, la heurística es determinante) debe ser el \emph{Descenso Iterativo}, puesto que permite alcanzar una gran profundidad y, por tanto, explorar un mayor número de nodos.
+
+
+    \section{Heurísticas}
+
+    En esta sección se describirán las heurísticas que se han implementado para evaluar los nodos del árbol de juego, y que son determinantes para el éxito de los métodos de búsqueda. Resaltamos que este aspecto ha sido con diferencia el más difícil de llevar a cabo, puesto que cambios ínfimos en los pesos de las heurísticas provocaban cambios drásticos en los resultados obtenidos. Debido además al gran tiempo que se tarda en realizar una partida, el número de pruebas ha sido también limitado, y por tanto es difícil llegar a un resultado óptimo.
+
+    Como propuesta de mejora, se podría realizar un algoritmo genético que determine de forma empírica los mejores pesos para cada parámetro, pero esto no se ha implementado por una evidente falta de tiempo. No obstante, gracias al hecho de que se puedan ejecutar archivos de forma paralela haciendo uso del Bot de Telegram, se han probado distintas configuraciones de pesos hasta que, finalmente, se dió con una que ganase contra los 6 Ninjas. Las heurísticas implementadas son las siguientes:
+    \subsection{Valoración Test}
+
+    Esta heurística, implementada en la clase \verb|ValoracionTest|, es la más básica de todas las heurísticas, y fue desarrollada en el tutorial. No entramos pues en más detalles, pero cuenta con varios pesos para situaciones muy sencillas.
+
+    \subsection{Heurística 1}
+
+    Esta ha sido la heurística que he ido desarrollando a lo largo del desarrollo de la práctica, y que se encuentra implementada en la clase \verb|Heuristica1|. Aunque he realizado decenas de pruebas con distintos parámetros (se ve reflejado en el uso del bot), no me era posible dar de forma manual con una configuración óptima que me ganase a todos los Ninjas, sino que siempre se resistía alguno (no siempre el mismo, iba cambiando). No fue hasta que la ejecuté con la \emph{Búsqueda con Profundidad Iterativa} que se pudo ganar a todos los Ninjas, y por tanto se consideró como la mejor heurística. Esta heurística tiene en cuenta los siguientes parámetros:
+    \begin{itemize}
+        \item Fichas en casillas seguras.
+        \item Fichas formando una barrea.
+        \item Fichas en la meta.
+        \item Fichas en la fila final, ya cercanas a la meta.
+        \item Fichas en la casilla de salida, que aún no están en juego.
+        \item Distancia a la casilla meta.
+        \item Penalización si se ha producido un rebote (puesto que se busca que llegue directo sin rebotes).
+        \item En el caso de que se esté en una casilla cercana a la meta, se penaliza si se está en una casilla de color distinto que la final (lo que provocaría el uso del dado \verb|yinyang| \Yinyang).
+        \item Penalización si no se puede usar cierto dado fijo (en mi caso, el $5$). Esto permite que se trate de evitar que se produzcan barreras.
+        \item Se beneficia si se ha comido una ficha (si es del adversario se puntúa aún más) y se puede emplear el dado de $20$.
+        \item Se beneficia si se ha llegado a la meta y, además, se puede usar el dado de $10$.
+    \end{itemize}
+
+    Como vemos, esta heurística tiene en cuenta una gran cantidad de parámetros, y se ha ido modificando a lo largo del desarrollo de la práctica. Los pesos finales se encuentran disponibles en el código.
+
+    \subsection{Heurística 2}
+
+    Esta heurística, implementada en la clase \verb|Heuristica2|, es un intento de mejora de la heurística anterior. En este caso, también se tiene en cuenta positivamente el agrupamiento de las piezas, puesto que entre ellas se protegerián. Aunque con el método de búsqueda del Descenso Iterativo se conseguía ganar a todos los Ninjas, con el método de búsqueda de Ordenación y Profundidad Dinámica se lograban peores resultados, y por tanto se descartó.
+
+    \section{Tabla Comparativa}
+
+    En la Tabla~\ref{tab:comparativaNinjas} se muestran los resultados obtenidos en las partidas jugadas contra los 3 Ninjas (tanto como jugador 1 como jugador 2). Se especifica el número del parámetro \verb|id|, el método de búsqueda empleado, la heurística empleada, y el resultado de las partidas de los ninjas.
+    \begin{observacion}
+    El resultado de las partidas con el mismo formato que en el bot. Se mostrarán $6$ símbolos consecutivos, donde el primero es el resultado contra el Ninja 1 jugando como jugador 1, el segundo es el resultado contra el Ninja 1 jugando como jugador 2, el tercero es el resultado contra el Ninja 2 jugando como jugador 1, etc. Es decir, el símbolo $i$ representa el resultado contra el Ninja $\lfloor (i-1)/2\rfloor + 1$ jugando como jugador $(i-1) \mod 2 +1$. Para las partidas ganadas se emplea el símbolo \gana, y para las partidas perdidas se emplea el símbolo \pierde.
+    \end{observacion}
+    \begin{table}
+        \centering
+        \begin{tabular}{@{}cllc@{}}
+            \toprule
+            \textbf{ID} & \textbf{Método de Búsqueda}        & \textbf{Heurística} & \textbf{Resultados}     \\ \midrule
+            0  & Poda Alfa-Beta                  & \verb|valoracionTest| & \pierde\pierde\pierde\pierde\pierde\pierde  \\
+            1  & Descenso Iterativo              & Heurística 1 &\gana\gana\gana\gana\gana\gana     \\
+            2  & \verb|thinkAleatorio|                  & -& \pierde\pierde\pierde\pierde\pierde\pierde               \\
+            3  & \verb|thinkFichaMasAdelantada|         & - & \pierde\pierde\pierde\pierde\pierde\pierde              \\
+            4  & \verb|thinkMejorOpcion|                & - & \pierde\pierde\pierde\pierde\pierde\pierde              \\
+            5  & \emph{Minimax}                         & Heurística 1& \pierde\pierde\pierde\pierde\pierde\pierde     \\
+            6  & \emph{Minimax} Limitado                & Heurística 1 & \pierde\pierde\gana\pierde\pierde\pierde    \\
+            7  & Poda Alfa-Beta                  & \verb|valoracionTest|& \pierde\pierde\pierde\pierde\pierde\pierde   \\
+            8  & Poda Alfa-Beta                  & Heurística 1& \pierde\pierde\gana\pierde\gana\pierde      \\
+            9  & Poda Alfa-Beta                  & Heurística 2& \gana\gana\pierde\gana\gana\pierde      \\
+            10 & Poda con Profundidad Dinámica                   & Heurística 1& \pierde\pierde\gana\pierde\pierde\gana     \\
+            11 & Poda con Profundidad Dinámica                   & Heurística 2 & \pierde\pierde\pierde\gana\pierde\pierde    \\
+            12 & Poda con Ordenación             & Heurística 1 & \gana\pierde\gana\gana\pierde\gana    \\
+            13 & Poda con Ordenación             & Heurística 2 & \gana\gana\gana\gana\gana\pierde     \\
+            14 & Poda con Ordenación y Profundidad Dinámica        & \verb|valoracionTest| & \pierde\pierde\pierde\pierde\gana\pierde  \\
+            15 & Poda con Ordenación  y Profundidad Dinámica        & Heurística 1 & \gana\gana\gana\gana\pierde\gana     \\
+            16 & Poda con Ordenación y Profundidad Dinámica        & Heurística 2 & \gana\pierde\gana\gana\pierde\gana     \\
+            17 & Descenso Iterativo              & \verb|valoracionTest| & \pierde\pierde\pierde\pierde\gana\pierde  \\
+            18 & Descenso Iterativo              & Heurística 1 & \gana\gana\gana\gana\gana\gana     \\
+            19 & Descenso Iterativo              & Heurística 2 & \gana\gana\gana\gana\gana\gana     \\ \bottomrule
+        \end{tabular}
+
+        \caption{Resultados obtenidos contra los Ninjas.}
+        \label{tab:comparativaNinjas}
+    \end{table}
+
+    Como era de esperar, los métodos de búsqueda implementados en el tutorial no dan buenos resultados, y tan solo el \emph{Minimax Limitado} es capaz de ganar a uno de los Ninjas. La Poda Alfa-Beta mejora ligeramente, y con heurísticas decentes logra algunas victorias. La Poda tan solo con Profundidad Dinámica no logra buenos resultados, puesto que requiere de la Ordenación para poder así explorar más nodos. La Poda con Ordenación mejora los resultados, ganando con la Heurística 2 a todos los Ninjas a excepción de una de las partidas contra el Ninja 3, y la Poda con Ordenación y Profundidad Dinámica logra también buenos resultados, ganando con la Heurística 1 a todos los Ninjas a excepción de una partida contra el Ninja 3. Por último, el Descenso Iterativo logra ganar a todos los Ninjas con las dos heurísticas representativas que se han implementado, y es el que mejores resultados ha dado. 
+
+    Como podemos ver, los resultados han ido siempre mejorando, muestra de que los métodos de búsqueda implementados han ido paliando los problemas de los anteriores.\\
+
+    Por otro lado, en la Tabla~\ref{tab:comparativaMias} se muestra una comparativa de los resultados obtenidos en partidas entre dos implementaciones propias.
+    \begin{observacion}
+        En cada fila, se mostrarán los identificadores de las dos implementaciones que se han enfrentado, y en la Tabla~\ref{tab:comparativaNinjas} podrá verse cada identificador con qué combinación de Método de Búsqueda y Heurística se corresponde. En el caso de que compitan dos identificadores iguales, en las columnas de ganadores tan solo se especificará si ganó el que jugaba como Jugador 1 o como Jugador 2.
+    \end{observacion}
+
+    \begin{table}
+        \centering
+        \begin{tabular}{@{}ccccc@{}}
+            \toprule
+            \textbf{ID A} & \textbf{ID B} & \textbf{Ganador AvsB} & \textbf{Ganador BvsA}\\
+            \midrule
+            18  & 19  & 19 & 19 \\
+            15  & 16  & 16 & 15 \\ \midrule
+            18 & 18 & \multicolumn{2}{c}{Jugador 2} \\
+            19 & 19 & \multicolumn{2}{c}{Jugador 2} \\
+            15 & 15 & \multicolumn{2}{c}{Jugador 2} \\
+            16 & 16 & \multicolumn{2}{c}{Jugador 2} \\ \midrule
+            8 & 10 & 8 & 10\\
+            8 & 12 & 12 & 12 \\
+            10 & 12 & 10 & 10 \\
+            8 & 15 & 8 & 15\\
+            15 & 18 & 18 & 15 \\
+            15 & 19 & 19 & 15 \\
+            16 & 19 & 16 & 16 \\
+            \bottomrule
+        \end{tabular}
+        \caption{Resultados obtenidos en partidas entre dos implementaciones propias.}
+        \label{tab:comparativaMias}
+    \end{table}
+
+    Como vemos, obtener resultados concluyentes de esta tabla no es en absoluto tarea sencilla, puesto que hay resultados que, a priori, parecen ser contradictorios. Algunos resultados que podemos concluir es que:    
+    \begin{itemize}
+        \item Podríamos pensar que, con ambas heurísticas y prácticamente en todos los casos, el Jugador 2 tiene más posibilidades de ganar (este es un hecho que se repite en casi todas las entradas de la tabla). No obstante, en los resultados realizados en el torneo diario del Bot, de 146 partidas jugadas tan solo se han perdido 24 partidas, 12 como jugador $1$ y 12 como jugador $2$. Esto podría dar a pensar que no es mejor la heurística para cierto jugador.
+    \end{itemize}
+    Más allá, es difícil sacar conclusiones en claro. Hay veces que es mejor la Poda ALfa-Beta a secas, a veces que es mejor con Ordenación, a veces que es mejor con Profundidad Dinámica... Hasta el identificador 16, que no le gana a todos los Ninjas, le gana al identificador 19 en ambos casos. En esta situación, es difícil obtener conclusiones.
+
+    \section{Conclusión Final}
+
+    Esta práctica, al igual que la anterior, nos ha sido de gran utilidad para terminar de comprender conceptos que en la parte teórica de la asignatura no se habían terminado de cubrir. Además, debido al gran trabajo que tiene detrás con el diseño gráfico y el motor del juego, han sido muy llamativas y atractivas para el estudiantado, hecho que ha permitido que se haya podido disfrutar de la práctica y que se agradece. También cabe destacar la utilidad de jugar contra otros amigos y el torneo diario, que ha permitido ir viendo el progreso y añadir además un cierto factor competitivo que anima a mejorar la práctica.
+
+    Por otro lado, sí me gustaría destacar el aspecto más complicado (desde mi punto de vista) de esta práctica, que era implementar una heurística representativa. La gran mayoría del tiempo empleado ha sido en realizar ajustes de los parámetros o mejorar la heurística que, junto al tiempo empleado esperando a que se ejecutasen las partidas (que era elevado), han hecho muy compleja la elección de una buena heurística. Para próximos años podría reconsiderarse este aspecto, puesto que se intuye que no es el objetivo principal de la práctica pero, no obstante, es en el que más tiempo se ha de invertir. Por ejemplo, una misma heurística cambiando muy ligeramente los parámetros pasaba de no ganarle a ningún Ninja a ganar 4 partidas, por lo que en cierto modo daba la sensación de que los resultados eran ``aleatorios''.
+
+    Con respecto a la evaluación cabe destacar que, debido a esa cierta ``aleatoriedad'' y que era complicado ganar las 6 partidas a los ninjas, que cada una se evaluase como un punto perjudicaba mucho. En mi caso personal, llegando a estar entre las mejores 10 prácticas según el torneo diario implementando distintos tipos de búsqueda, no llegaba a ganarle a los 6. No obstante, compañeros que tan solo empleaban la Poda Alfa Beta normal normal sí lograban estos 6 puntos. Este hecho por tanto considero que debería tenerse en cuenta de cara a próximos años.
+
+    Por último, también me gustaría destacar la gran utilidad del comando del Bot \verb|battleninja|, que nos ha permitido realizar todas las pruebas de forma cómoda pero, especialmente, rápida. Sin ese comando, realizar los ajustes para obtener una práctica que ganase las 6 partidas sería impensable, puesto que, al menos en mi caso, me han hecho falta $33$ versiones de la misma heurística (con distintos parámetros) para poder llegar a una que ganase las 6 partidas. Si no se hubiese podido ejecutar de forma paralela, habría sido imposible realizar dichas pruebas. Además, las conclusiones obtenidas y reflejadas en la Tabla~\ref{tab:comparativaNinjas} también habrían tardado demasiado.
+\end{document}
