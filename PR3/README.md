@@ -1,9 +1,5 @@
 # Inteligencia Artificial – Práctica 3: ParCheckers
 
-Solución de **David Segura Sánchez** para la Práctica 3 de *Inteligencia Artificial* (Doble Grado en Informática y Matemáticas, Universidad de Granada), sobre el simulador que proporciona el profesorado.
-
-## Qué hay aquí
-
 Un jugador automático de Parchís (ParCheckers) basado en **Minimax con poda alfa-beta**. Se implementaron y compararon tres variantes:
 
 - **Alfa-beta clásica.**
@@ -28,7 +24,3 @@ Los métodos básicos del tutorial (jugador aleatorio, ficha más adelantada, Mi
 ## Cómo compilar y ejecutar
 
 Sigue la guía de instalación del simulador: [README_Profesorado.md](./README_Profesorado.md).
-
-## Autor
-
-David Segura Sánchez · Doble Grado en Informática y Matemáticas · UGR
